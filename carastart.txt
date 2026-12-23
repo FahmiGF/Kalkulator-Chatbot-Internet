@@ -1,0 +1,25 @@
+================================================================================
+                 CARA MENJALANKAN: KALKULATOR + CHATBOT
+================================================================================
+
+Aplikasi Kalkulator Pintar dengan Chatbot Asisten dan Integrasi Web.
+
+Persyaratan:
+- Python 3.8+ (untuk aplikasi Desktop Tkinter)
+- Node.js (untuk versi Web)
+
+CARA 1: Menjalankan Aplikasi Desktop (Tkinter - Paling Praktis):
+1. Cukup klik dua kali file:
+   jalankan.bat
+   (atau ketik di terminal: python app.py)
+2. Jendela aplikasi desktop akan langsung muncul.
+
+CARA 2: Menjalankan Versi Web (Node.js):
+1. Buka Terminal di folder ini:
+   cd "C:\Kuliah Sisfor\Github Project\kalkulator-chatbot"
+2. Jalankan server web:
+   npm start
+   (atau: node server.js)
+3. Buka browser di http://localhost:3000
+
+Untuk menghentikan: Tutup jendela aplikasi atau tekan Ctrl + C di terminal.
